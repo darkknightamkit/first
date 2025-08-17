@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Box model Example</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      padding: 20px;
+    }
+    .box-model-demo{
+      width: 300px;
+      height: 200px;
+      padding: 20px;
+      border: 5px solid #333;
+      margin: 30px;
+      background-color: #f0f0f0;
+    }
+    .content-box{
+      box-sizing:content-box;
+      background-color: #ccffcc;
+    }
+    .border-box{
+      box-sizing: border-box;
+      background-color: #ccffcc;
+    }
+    .box-model-demo p{
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <h2>this is the box</h2>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam perspiciatis facilis veritatis.</p>
+  <h3>nolans</h3>
+  <p>Lorem ipsum dolor sit.</p>
+</body>
+</html>
